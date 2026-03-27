@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carousell Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Carousell Clone</h1>
+    <button id="addItemBtn">+ Add Item</button>
+  </header>
+
+  <main>
+    <div id="itemList" class="grid"></div>
+  </main>
+
+  <!-- Modal for adding new items -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Add New Item</h2>
+      <input type="text" id="itemTitle" placeholder="Item title">
+      <input type="text" id="itemPrice" placeholder="Price">
+      <input type="text" id="itemImage" placeholder="Image URL">
+      <button id="saveItemBtn">Save</button>
+      <button id="closeModalBtn">Cancel</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
